@@ -1,0 +1,142 @@
+﻿category,expression,listening_priority,communicative_function,listener_action,example
+Contrast and concession,but,A,Reverses or qualifies previous point,Listen for the qualification after but.,"It works, but it overheats."
+Contrast and concession,though,A,Concession or afterthought,"If sentence-final, reinterpret the preceding claim.","It's expensive, though."
+Contrast and concession,although,A,Concedes a fact,Retain both clauses; locate the main assertion.,"Although it works, we need more tests."
+Contrast and concession,even though,A,Strong concession,Notice the unexpected coexistence of facts.,"Even though it passed, I'm concerned."
+Contrast and concession,that said,A,Qualifies previous statement,"Expect a counterweight, not necessarily a rejection.","It's reliable. That said, it's slow."
+Contrast and concession,having said that,A,Qualifies previous statement,Expect a reservation.,"It's a good design. Having said that, it's costly."
+Contrast and concession,still,A,Persistence despite a drawback,Identify what remains true.,"It's risky. Still, it's worth trying."
+Contrast and concession,yet,A,Unexpected contrast,Listen for the conflicting fact.,"It's small, yet powerful."
+Contrast and concession,then again,A,Reconsiders a judgment,Update the earlier evaluation.,"It's expensive. Then again, it may last longer."
+Contrast and concession,however,A,Contrast or qualification,Locate the exception or opposing point.,"However, the results are preliminary."
+Contrast and concession,on the other hand,B,Alternative perspective,Keep both sides of the trade-off.,"On the other hand, it uses less power."
+Contrast and concession,whereas,B,Direct comparison,Track both contrasted subjects.,"A is fast, whereas B is accurate."
+Contrast and concession,anyway,B,Returns to topic or dismisses obstacle,Use context to identify whether the topic resets.,"Anyway, back to the design."
+Contrast and concession,even so,B,Concession with persistence,Notice the conclusion surviving the objection.,"Even so, we should test it."
+"Cause, inference and consequence",because,A,Gives reason,Capture the causal explanation.,It failed because the buffer overflowed.
+"Cause, inference and consequence",so,A,"Consequence, inference or transition",Determine whether it introduces a result or simply a new turn.,So we need a larger buffer.
+"Cause, inference and consequence",that's why,A,Explains outcome,Connect the result to the preceding cause.,That's why it resets.
+"Cause, inference and consequence",which is why,A,Links an explanation to an outcome,Connect the preceding clause to the consequence.,"The signal is noisy, which is why we filter it."
+"Cause, inference and consequence",that's because,A,Explains a previous claim,Listen for the reason.,That's because the clock is unstable.
+"Cause, inference and consequence",otherwise,A,Alternative consequence,Capture what happens if the condition is unmet.,"Check the voltage; otherwise, it may fail."
+"Cause, inference and consequence",in that case,A,Conditional inference,Track which situation justifies the conclusion.,"In that case, we should restart."
+"Cause, inference and consequence",given that,B,Premise or contextual reason,Capture the assumption supporting the conclusion.,"Given that it's stable, we can proceed."
+"Cause, inference and consequence",therefore,B,Explicit inference,Check whether the premise supports the result.,"Therefore, the error must be bounded."
+"Cause, inference and consequence",as a result,B,Consequence,Distinguish outcome from reason.,"As a result, the motor stopped."
+"Cause, inference and consequence",after all,B,Supporting reminder or revised outcome,Determine whether it justifies or reverses a claim.,"We should check it; after all, it's a prototype."
+"Conditions, scope and exceptions",if,A,Conditional premise,Keep the claim conditional.,"If it passes, we'll merge it."
+"Conditions, scope and exceptions",only if,A,Necessary condition,Do not mistake necessity for sufficiency.,It starts only if the voltage is high enough.
+"Conditions, scope and exceptions",unless,A,Exception to a condition,Track the negative condition.,It will run unless the sensor fails.
+"Conditions, scope and exceptions",as long as,A,Condition or duration,Capture the condition that must hold.,It's safe as long as the current is limited.
+"Conditions, scope and exceptions",assuming that,A,Unverified premise,Do not treat the assumption as established.,"Assuming that the model is correct, this should work."
+"Conditions, scope and exceptions",even if,A,Conclusion independent of condition,Notice what remains true either way.,"Even if it fails, we'll learn something."
+"Conditions, scope and exceptions",in case,A,Precaution for possibility,Distinguish precaution from conditional action.,Save a copy in case it crashes.
+"Conditions, scope and exceptions",at least,A,Lower bound or consolation,Check what minimum is asserted.,At least three tests are needed.
+"Conditions, scope and exceptions",at most,A,Upper bound,Capture the limit.,It takes at most ten seconds.
+"Conditions, scope and exceptions",except for,A,Excludes an item,Retain the exception.,Everything works except for the display.
+"Conditions, scope and exceptions",not necessarily,A,"Rejects necessity, not the entire claim",Do not interpret it as definitely not.,Faster isn't necessarily better.
+"Conditions, scope and exceptions",for now,A,Temporary scope,Do not treat the decision as permanent.,We'll keep this design for now.
+"Conditions, scope and exceptions",so far,A,Evidence limited to present,Avoid assuming future performance.,"So far, all tests have passed."
+"Conditions, scope and exceptions",provided that,B,Explicit condition,Record the prerequisite.,We can proceed provided that it passes.
+"Conditions, scope and exceptions",when it comes to,B,Narrows topic,Identify the relevant domain.,"When it comes to latency, A is better."
+"Conditions, scope and exceptions",as far as ... is concerned,B,Limits domain,Do not generalize beyond this scope.,"As far as safety is concerned, it's fine."
+"Conditions, scope and exceptions",in general,B,Generalization,Expect possible exceptions.,"In general, lower latency is better."
+Correction and reformulation,actually,A,"Correction, surprise or added fact",Check whether earlier understanding needs updating.,"Actually, the error is in the driver."
+Correction and reformulation,I mean,A,"Clarification, repair or emphasis",Listen for the intended formulation.,"It's unstable—I mean, under heavy load."
+Correction and reformulation,what I mean is,A,Explicit restatement,Prioritize the clarified meaning.,What I mean is that we need more data.
+Correction and reformulation,or rather,A,Replaces preceding wording,Update the earlier term.,"It's a sensor, or rather, a transducer."
+Correction and reformulation,let me put it this way,A,Reframes explanation,Expect an alternative representation.,Let me put it this way: the buffer is full.
+Correction and reformulation,in other words,A,Paraphrase or interpretation,Compare the restatement with the original.,"In other words, the task is blocked."
+Correction and reformulation,not exactly,A,Partial disagreement or correction,Do not read as full agreement.,Not exactly. It works only in simulation.
+Correction and reformulation,"well, actually",A,Softened correction,Expect a revision.,"Well, actually, we already tried that."
+Correction and reformulation,more precisely,B,Refines claim,Capture the narrower formulation.,"More precisely, the error is periodic."
+Correction and reformulation,basically,B,Simplification,Expect omitted details or caveats.,"Basically, it converts voltage into current."
+Correction and reformulation,essentially,B,Core characterization,"Retain the central idea, not exact equivalence.","Essentially, it's a feedback loop."
+Attention and information hierarchy,the thing is,A,Introduces key issue or explanation,Increase attention to the next clause.,"The thing is, we can't reproduce it."
+Attention and information hierarchy,the point is,A,Central argument,Prioritize the following claim.,The point is that we need a baseline.
+Attention and information hierarchy,what matters is,A,Identifies decisive criterion,Capture the criterion.,What matters is whether it's stable.
+Attention and information hierarchy,the problem is,A,Introduces obstacle,Capture the blocker.,The problem is that the clock drifts.
+Attention and information hierarchy,the catch is,A,Introduces hidden drawback,Listen for a constraint missed earlier.,The catch is that it needs more memory.
+Attention and information hierarchy,keep in mind,A,Important caveat,Retain the following fact for later reasoning.,Keep in mind that this is a simulation.
+Attention and information hierarchy,what I'm saying is,A,Reasserts intended point,Listen for central intention.,What I'm saying is we need a test.
+Attention and information hierarchy,it turns out,A,Reveals discovery,Update the previous model.,It turns out the cable was faulty.
+Attention and information hierarchy,more importantly,A,Raises priority,Give the following point greater weight.,"More importantly, it's safe."
+Attention and information hierarchy,above all,B,Highest priority,Identify the dominant criterion.,"Above all, protect the hardware."
+Attention and information hierarchy,especially,B,Highlights subset,Capture the emphasized item.,"It's useful, especially for debugging."
+Attention and information hierarchy,in particular,B,Specifies focus,Distinguish selected example from whole class.,"In particular, check the interrupt handler."
+Attention and information hierarchy,for example,B,Introduces illustration,Do not confuse example with general rule.,"For example, we could test a smaller motor."
+Attention and information hierarchy,say,B,Hypothetical example,Recognize invented illustrative values.,Say we use a 12-volt supply.
+"Certainty, evidence and commitment",I think,A,Personal judgment or softener,Distinguish belief from verified fact.,I think the driver is broken.
+"Certainty, evidence and commitment",I guess,A,Tentative judgment or reluctant acceptance,Check tone and commitment.,I guess we could try it.
+"Certainty, evidence and commitment",I'm not sure,A,Explicit uncertainty,Do not treat following claim as confirmed.,I'm not sure it will work.
+"Certainty, evidence and commitment",as far as I know,A,Limits knowledge,Treat claim as bounded by speaker knowledge.,"As far as I know, it's supported."
+"Certainty, evidence and commitment",from what I can tell,A,Inference from available evidence,Distinguish observation from conclusion.,"From what I can tell, the task is blocked."
+"Certainty, evidence and commitment",it seems like,A,Tentative inference,Check what is evidence versus interpretation.,It seems like a timing issue.
+"Certainty, evidence and commitment",apparently,A,Reported or apparent information,Source or certainty may be limited.,"Apparently, the patch fixes it."
+"Certainty, evidence and commitment",probably,A,Likely but uncertain,Retain probability rather than certainty.,It'll probably work.
+"Certainty, evidence and commitment",maybe,A,Possibility or soft suggestion,Identify whether claim or proposal is tentative.,Maybe we should try another board.
+"Certainty, evidence and commitment",I'm pretty sure,A,High but incomplete confidence,Retain remaining uncertainty.,I'm pretty sure it's the clock.
+"Certainty, evidence and commitment",definitely,A,Strong commitment,"Note confidence, not proof.",It's definitely reproducible.
+"Certainty, evidence and commitment",I wouldn't rule out,A,Keeps possibility open,Do not interpret as a positive diagnosis.,I wouldn't rule out a driver bug.
+"Certainty, evidence and commitment",I suppose,B,Tentative belief or acceptance,Notice limited commitment.,I suppose that's possible.
+"Certainty, evidence and commitment",possibly,B,Possibility,Avoid interpreting possibility as likelihood.,It's possibly a hardware fault.
+"Certainty, evidence and commitment",I would say,B,Qualified judgment,Treat as assessment rather than established fact.,I would say it's ready for testing.
+"Certainty, evidence and commitment",obviously,B,Presents claim as evident,Check whether it is actually supported.,"Obviously, we need a power supply."
+"Certainty, evidence and commitment",of course,B,Assumed shared knowledge or concession,Identify what speaker treats as given.,"Of course, we'll need to verify that."
+"Certainty, evidence and commitment",I take it,B,Assumption seeking confirmation,Check whether a response is expected.,I take it you've tested this?
+"Attitude, agreement and disagreement",well,A,"Response preface, hesitation or qualification",Listen to tone and following response.,"Well, I'm not sure that's right."
+"Attitude, agreement and disagreement",I see your point,A,Acknowledges reasoning,Expect possible disagreement afterward.,"I see your point, but we need more data."
+"Attitude, agreement and disagreement",I'm afraid,A,Softens unwelcome news or disagreement,Listen for the negative message.,I'm afraid we can't support that.
+"Attitude, agreement and disagreement",not really,A,Soft or qualified rejection,Do not treat as agreement.,Not really. It's still unstable.
+"Attitude, agreement and disagreement",I wouldn't say that,A,Soft disagreement,Expect a revised judgment.,I wouldn't say that it's finished.
+"Attitude, agreement and disagreement",unfortunately,A,Negative evaluation,Capture the unfavorable development.,"Unfortunately, the test failed."
+"Attitude, agreement and disagreement",I'd rather,A,Preference,Identify preferred alternative.,I'd rather test it first.
+"Attitude, agreement and disagreement",I'd suggest,A,Recommendation,Distinguish suggestion from requirement.,I'd suggest adding a filter.
+"Attitude, agreement and disagreement",we might want to,A,Soft recommendation,Consider whether action is being proposed.,We might want to check the logs.
+"Attitude, agreement and disagreement",right,B,"Acknowledgment, check or transition",Determine whether it seeks confirmation.,"Right, let's move on."
+"Attitude, agreement and disagreement",fair enough,B,"Accepts a point, not necessarily endorses it",Check whether disagreement remains.,"Fair enough, but we still need tests."
+"Attitude, agreement and disagreement",I see,B,Signals understanding,Do not assume agreement.,I see. That explains the delay.
+"Attitude, agreement and disagreement",exactly,B,Strong alignment,Identify the point being endorsed.,"Exactly, that's what I meant."
+"Attitude, agreement and disagreement",to be fair,B,Balances criticism,Expect mitigating context.,"To be fair, it's an early prototype."
+"Attitude, agreement and disagreement",frankly,B,Signals direct evaluation,Listen for potentially critical stance.,"Frankly, the evidence is weak."
+"Attitude, agreement and disagreement",fortunately,B,Positive evaluation,Identify what the speaker welcomes.,"Fortunately, the backup works."
+"Attitude, agreement and disagreement",I hope,B,"Desire, not prediction",Separate desired outcome from expected outcome.,I hope it works.
+"Topic, sequence and turn management",before we move on,A,Signals outstanding issue,Listen for something needing resolution.,"Before we move on, check the assumptions."
+"Topic, sequence and turn management",in short,A,Summarizes,Capture the compressed conclusion.,"In short, we need better tests."
+"Topic, sequence and turn management",now,B,Moves to a new point or phase,Check whether temporal meaning or topic shift is intended.,"Now, let's look at the output."
+"Topic, sequence and turn management",by the way,B,Introduces side topic,Mark a topic change.,"By the way, the board arrived."
+"Topic, sequence and turn management",speaking of,B,Associative topic transition,Link new topic to previous one.,"Speaking of boards, have you tested yours?"
+"Topic, sequence and turn management",back to,B,Returns to earlier topic,Restore earlier context.,Back to the original question.
+"Topic, sequence and turn management",first of all,B,Starts sequence,Expect additional points.,"First of all, check the wiring."
+"Topic, sequence and turn management",then,B,Sequence or consequence,Distinguish temporal order from inference.,Then we can flash the firmware.
+"Topic, sequence and turn management",meanwhile,B,Parallel event or contrasting development,Track the second timeline.,"Meanwhile, the other task keeps running."
+"Topic, sequence and turn management",on top of that,B,Adds supporting or aggravating point,Accumulate rather than replace information.,"On top of that, it's cheaper."
+"Topic, sequence and turn management",also,B,Addition,Connect to previous claim.,It also supports DMA.
+"Topic, sequence and turn management",besides,B,Additional reason or point,Listen for reinforcing argument.,"Besides, we already have the tools."
+"Topic, sequence and turn management",all in all,B,Overall evaluation,Integrate preceding points.,"All in all, it was a useful experiment."
+"Topic, sequence and turn management",long story short,B,Skips details to outcome,Listen for key result.,"Long story short, we fixed it."
+"Topic, sequence and turn management",you know,C,"Shared knowledge, hesitation or engagement",Usually continue listening; check whether a response is sought.,"It's tricky, you know."
+"Topic, sequence and turn management",like,C,"Approximation, example, quotation or filler",Check whether it modifies precision or merely fills space.,"It took, like, ten minutes."
+"Topic, sequence and turn management",um / uh,C,Hesitation or planning,Do not infer uncertainty automatically.,"Um, let me check."
+"Topic, sequence and turn management",let me see,C,Signals thinking,Allow speaker time; await substantive answer.,Let me see. We have two options.
+"Topic, sequence and turn management",if you know what I mean,C,Checks shared interpretation,Consider implied meaning and context.,"It's a little awkward, if you know what I mean."
+"Negation, degree and modal force",not quite,A,Incomplete attainment or agreement,Identify the missing degree.,It's not quite ready.
+"Negation, degree and modal force",not yet,A,Negative status with future possibility,"Record current status, not permanent failure.",It's not ready yet.
+"Negation, degree and modal force",hardly,A,Almost no degree,Recognize near-negation.,It hardly moves.
+"Negation, degree and modal force",barely,A,Only just reaches threshold,Notice narrow margin.,It barely passes.
+"Negation, degree and modal force",just,A,"Restriction, recency or softening",Identify scope from stress and context.,Just check the first register.
+"Negation, degree and modal force",only,A,Restricts scope,Identify exactly what is excluded.,Only the first test passed.
+"Negation, degree and modal force",even,A,Marks unexpected inclusion,Identify the surprising element.,Even the backup failed.
+"Negation, degree and modal force",necessarily,A,Necessity or logical entailment,Track whether necessity is asserted or negated.,That doesn't necessarily follow.
+"Negation, degree and modal force",should,A,Expectation or recommendation,Distinguish predicted behavior from obligation.,It should work now.
+"Negation, degree and modal force",must,A,Requirement or strong deduction,Identify which sense applies.,It must be the clock.
+"Negation, degree and modal force",have to,A,Necessity or obligation,Capture nonoptional action or constraint.,We have to reset it.
+"Negation, degree and modal force",don't have to,A,Absence of obligation,Do not confuse with prohibition.,You don't have to restart.
+"Negation, degree and modal force",mustn't,A,Prohibition,Capture forbidden action.,You mustn't exceed the limit.
+"Negation, degree and modal force",could,A,"Possibility, ability or suggestion",Do not mistake for commitment.,We could use DMA.
+"Negation, degree and modal force",would,A,"Hypothetical result, preference or polite request",Track implied condition or intention.,That would reduce latency.
+"Negation, degree and modal force",might,A,Possibility,Preserve uncertainty.,It might fail under load.
+"Negation, degree and modal force",be supposed to,A,Expectation or intended behavior,Distinguish intended from actual behavior.,It's supposed to reset automatically.
+"Negation, degree and modal force",kind of / sort of,B,Approximation or hedge,Do not treat categorization as exact.,It's kind of unstable.
+"Negation, degree and modal force",pretty much,B,Near-completeness,Allow for remaining exceptions.,It's pretty much done.
+"Negation, degree and modal force",more or less,B,Approximate equivalence,Allow deviation.,The results are more or less the same.

@@ -1,0 +1,147 @@
+﻿category,word,concise_elucidation,related_words_or_collocations,source_line
+Computing and control,asymmetric,Not invariant under a relevant symmetry operation,symmetry; imbalance,878
+Computing and control,buffer,Temporary storage between producers and consumers,queue; overflow,1578
+Computing and control,cache,Fast storage holding reusable data,memory; latency,1657
+Computing and control,compile,Translate source code into another representation,compiler; assembly,2356
+Computing and control,concatenate,Join sequences end to end,string; append,2408
+Computing and control,concurrent,Progressing during overlapping time intervals,parallel; scheduling,2442
+Computing and control,constraint,Restriction on admissible solutions or states,optimization; feasibility,2582
+Computing and control,convergence,Approach toward a limiting value or state,stability; iteration,2670
+Computing and control,deadlock,State in which participants wait indefinitely for each other,mutex; resource,3077
+Computing and control,derivative,Local rate of change of a function,gradient; calculus,3339
+Computing and control,determinant,Scalar associated with a square matrix,matrix; singularity,3412
+Computing and control,discrete,Having separate rather than continuous values,continuous; sampling,3609
+Computing and control,encapsulate,Hide or package implementation behind an interface,abstraction; module,4198
+Computing and control,equilibrium,State satisfying a balance or zero net evolution,stability; steady state,4372
+Computing and control,extrapolate,Estimate beyond known observations,interpolate; prediction,4673
+Computing and control,gradient,Vector of partial derivatives for a scalar field,derivative; optimization,5593
+Computing and control,integral,Accumulated quantity defined by integration,calculus; derivative,6759
+Computing and control,interpolate,Estimate a value within known data points,approximation; extrapolate,6817
+Computing and control,kernel,Core component of an operating system,scheduler; system call,7080
+Computing and control,latency,Delay between an event and response,throughput; timing,7207
+Computing and control,matrix,Rectangular array representing quantities or linear maps,vector; determinant,7738
+Computing and control,optimal,Best according to a specified objective,optimization; criterion,8695
+Computing and control,protocol,Rules governing communication,packet; interface,9875
+Computing and control,trajectory,Path of a state or object over time,motion; state,12795
+Earth science and astronomy,accretion,Growth by accumulation of material,planet formation; sediment,115
+Earth science and astronomy,apogee,Point of an Earth orbit farthest from Earth,perigee; orbit,629
+Earth science and astronomy,aquifer,Geological formation storing and transmitting groundwater,groundwater; porosity,702
+Earth science and astronomy,archipelago,Group of islands,island; geography,722
+Earth science and astronomy,asteroid,Small rocky or metallic Solar System body,comet; meteorite,860
+Earth science and astronomy,estuary,Coastal water body where river and sea water mix,tide; salinity,4433
+Earth science and astronomy,fluvial,Relating to rivers,sediment; erosion,5070
+Earth science and astronomy,igneous,Formed by cooling molten rock,magma; basalt,6238
+Earth science and astronomy,interstellar,Situated between stars,galaxy; nebula,6831
+Earth science and astronomy,lithosphere,Rigid outer layer of Earth,crust; mantle,7419
+Earth science and astronomy,nadir,Point directly below an observer,zenith; orbit,8243
+Earth science and astronomy,zenith,Point directly overhead,nadir; celestial sphere,13853
+Economics and finance,accrue,"Accumulate over time, especially interest or entitlement",accrual; interest,116
+Economics and finance,amortize,Allocate cost or repay debt over time,depreciation; principal,490
+Economics and finance,collateral,Asset pledged to secure a loan,security; mortgage,2236
+Economics and finance,dividend,Distribution of company earnings or assets to shareholders,share; equity,3755
+Economics and finance,equity,Ownership interest or assets minus liabilities,capital; shareholder,4377
+Economics and finance,fiscal,Relating to public revenue and expenditure,taxation; budget,4958
+Economics and finance,monopoly,Market dominated by a single supplier,competition; market,8091
+Economics and finance,recession,Significant decline in economic activity,GDP; contraction,10242
+Economics and finance,tariff,Tax or duty on traded goods,customs; import,12426
+Economics and finance,underwrite,Assume financial risk or guarantee an issue,insurance; securities,13075
+Electrical and electronics,actuate,Cause a mechanism to operate,actuator; activation,171
+Electrical and electronics,amplitude,Magnitude of an oscillating quantity,frequency; phase,496
+Electrical and electronics,attenuate,Reduce signal amplitude or intensity,attenuation; gain,906
+Electrical and electronics,conductivity,Ability of a material to conduct current,resistivity; conductor,2461
+Electrical and electronics,conductor,Material or object carrying electric current,insulator; conductivity,2462
+Electrical and electronics,feedback,Return of output information to influence input,control; stability,4835
+Electrical and electronics,flux,Field passing through a surface,magnetic flux; flux linkage,5071
+Electrical and electronics,frequency,Number of cycles per unit time,period; hertz,5233
+Electrical and electronics,insulation,Material or arrangement resisting unwanted current,dielectric; breakdown,6746
+Electrical and electronics,modulate,Vary a carrier or signal according to another signal,modulation; carrier,8049
+Electrical and electronics,oscillate,Vary repeatedly about a state,frequency; oscillator,8756
+Electrical and electronics,rectify,Convert AC to unidirectional current,rectifier; diode,10284
+Electrical and electronics,relay,Electrically operated switch,coil; contact,10399
+Electrical and electronics,transistor,Semiconductor device for switching or amplification,semiconductor; amplifier,12821
+"Language, arts and philosophy",allegory,Narrative with an extended secondary meaning,symbolism; fable,394
+"Language, arts and philosophy",antithesis,Contrasting idea or rhetorical juxtaposition,contrast; thesis,604
+"Language, arts and philosophy",aphorism,Concise statement of a general observation,maxim; adage,623
+"Language, arts and philosophy",catharsis,Emotional release or purification in aesthetic theory,tragedy; purgation,1835
+"Language, arts and philosophy",connotation,Association beyond literal meaning,denotation; implication,2527
+"Language, arts and philosophy",denotation,Direct or referential meaning,connotation; reference,3276
+"Language, arts and philosophy",empiricism,View emphasizing experience as a source of knowledge,observation; rationalism,4179
+"Language, arts and philosophy",metaphysics,Study of fundamental reality,ontology; causation,7884
+Law and governance,abdicate,Formally relinquish a throne or office,resign; succession,9
+Law and governance,abrogate,Formally repeal a law or agreement,repeal; annul,45
+Law and governance,acquit,Find a defendant not guilty,acquittal; verdict,149
+Law and governance,affidavit,Written statement confirmed by oath or affirmation,testimony; evidence,281
+Law and governance,arbitration,Resolution of a dispute by an appointed third party,arbitrator; mediation,711
+Law and governance,arraign,Bring an accused person before a court to answer charges,indict; defendant,758
+Law and governance,bequeath,Leave property by will,bequest; testament,1239
+Law and governance,caveat,Warning or qualification; also a formal legal notice,proviso; condition,1853
+Law and governance,cloture,Legislative procedure for ending debate,filibuster; vote,2159
+Law and governance,contravene,Violate a law or rule,infringe; breach,2645
+Law and governance,indict,Formally accuse of a crime,indictment; prosecution,6508
+Law and governance,injunction,Court order requiring or prohibiting an action,order; remedy,6648
+Law and governance,jurisdiction,Legal authority over a matter or territory,court; authority,7061
+Law and governance,jurisprudence,Theory or study of law,legal philosophy; precedent,7062
+Law and governance,litigation,Process of conducting a lawsuit,litigant; lawsuit,7421
+Law and governance,subpoena,Formal order to attend or provide evidence,witness; testimony,12127
+Life science and medicine,abscission,Natural separation of plant parts,leaf; senescence,47
+Life science and medicine,acarpous,Not producing fruit,botany; fruit,78
+Life science and medicine,aerobic,Requiring or involving oxygen,anaerobic; respiration,268
+Life science and medicine,anaerobic,Occurring without oxygen,aerobic; fermentation,504
+Life science and medicine,anthropoid,Resembling humans or belonging to anthropoid primates,primate; anthropology,587
+Life science and medicine,antibody,Immune protein recognizing an antigen,antigen; immunity,591
+Life science and medicine,aperture,Opening through which light or material passes,orifice; optics,621
+Life science and medicine,arboreal,Living in or associated with trees,habitat; canopy,713
+Life science and medicine,atrophy,Wasting or reduction of tissue,muscle; degeneration,894
+Life science and medicine,carcinogen,Agent capable of causing cancer,carcinoma; mutation,1767
+Life science and medicine,chromosome,DNA-containing structure carrying genetic information,gene; genome,2032
+Life science and medicine,cytology,Study of cells,histology; microscopy,3015
+Life science and medicine,ecdysis,Shedding of an outer covering,molt; arthropod,3995
+Life science and medicine,endemic,Habitually present in a population or region,epidemic; prevalence,4223
+Life science and medicine,epidermis,Outer layer of skin or plant surface,dermis; tissue,4352
+Life science and medicine,histology,Microscopic study of tissues,cytology; anatomy,6014
+Life science and medicine,homeostasis,Regulation maintaining internal conditions,feedback; physiology,6047
+Life science and medicine,metabolism,Chemical processes sustaining an organism,enzyme; energy,7876
+Life science and medicine,pathogen,Agent capable of causing disease,infection; immunity,9025
+Life science and medicine,photosynthesis,Conversion of light energy into chemical energy,chlorophyll; carbon dioxide,9281
+Life science and medicine,symbiosis,Close association between different organisms,mutualism; parasitism,12344
+Life science and medicine,vertebrate,Animal with a vertebral column,invertebrate; chordate,13358
+Mechanical and materials engineering,abrasion,Surface wear caused by rubbing,wear; friction,40
+Mechanical and materials engineering,alloy,Metallic material containing multiple elements,metallurgy; composition,408
+Mechanical and materials engineering,axle,Shaft supporting or transmitting wheel rotation,shaft; bearing,1014
+Mechanical and materials engineering,bearing,Component supporting relative motion and load,shaft; lubrication,1158
+Mechanical and materials engineering,brittle,Prone to fracture with little plastic deformation,ductile; fracture,1534
+Mechanical and materials engineering,centrifugal,Directed away from an axis in a rotating frame,centripetal; rotation,1893
+Mechanical and materials engineering,centripetal,Directed toward the center of circular motion,acceleration; rotation,1894
+Mechanical and materials engineering,creep,Time-dependent deformation under sustained load,strain; temperature,2870
+Mechanical and materials engineering,ductile,Able to undergo substantial plastic deformation before fracture,malleable; tensile,3918
+Mechanical and materials engineering,elasticity,Ability to recover shape after unloading,strain; stress,4070
+Mechanical and materials engineering,extrude,Force material through a shaped opening,die; extrusion,4683
+Mechanical and materials engineering,fatigue,Damage accumulating under repeated loading,fracture; cyclic stress,4798
+Mechanical and materials engineering,flange,Projecting rim used for joining or reinforcement,joint; fastener,4992
+Mechanical and materials engineering,fulcrum,Pivot about which a lever turns,lever; moment,5282
+Mechanical and materials engineering,girder,Large structural beam,beam; load,5484
+Mechanical and materials engineering,inertia,Resistance to change in motion,mass; momentum,6554
+Mechanical and materials engineering,kinetic,Relating to motion,kinetic energy; dynamics,7103
+Mechanical and materials engineering,laminate,Bond layers to form a material,composite; adhesion,7163
+Mechanical and materials engineering,lathe,Machine tool that rotates a workpiece for cutting,machining; spindle,7211
+Mechanical and materials engineering,lubricant,Substance reducing friction and wear,lubrication; bearing,7512
+Mechanical and materials engineering,malleable,Able to be shaped by compressive deformation,ductile; forging,7626
+Mechanical and materials engineering,metallurgy,Science and technology of metals,alloy; casting,7879
+Mechanical and materials engineering,momentum,Mass times velocity in classical mechanics,impulse; conservation,8070
+Mechanical and materials engineering,shear,Deformation or loading parallel to a surface,torsion; stress,11269
+Mechanical and materials engineering,strain,Relative deformation of a material,stress; elasticity,12032
+Mechanical and materials engineering,stress,Internal force per unit area,strain; load,12056
+Mechanical and materials engineering,torque,Moment of a force about an axis,rotation; moment,12732
+Mechanical and materials engineering,truss,Framework of members commonly arranged in triangles,beam; tension,12932
+Physics and chemistry,alkali,Water-soluble base,acid; pH,386
+Physics and chemistry,anhydrous,Containing no water,hydrate; dehydration,541
+Physics and chemistry,catalyst,Substance increasing reaction rate without net consumption,reaction; enzyme,1825
+Physics and chemistry,convection,Heat transfer involving bulk fluid motion,conduction; radiation,2663
+Physics and chemistry,distillation,Separation using differences in volatility,evaporation; condensation,3711
+Physics and chemistry,electron,Negatively charged elementary particle,charge; atom,4085
+Physics and chemistry,isotope,Atoms of an element with different neutron numbers,nucleus; atomic mass,6959
+Physics and chemistry,neutron,Electrically neutral nucleon,proton; nucleus,8350
+Physics and chemistry,osmosis,Net solvent transport through a selectively permeable membrane,diffusion; membrane,8757
+Physics and chemistry,precipitate,Solid formed from a solution,solubility; precipitation,9594
+Physics and chemistry,refraction,Change of wave direction caused by speed change,reflection; refractive index,10326
+Physics and chemistry,sublimate,Pass directly from solid to gas,phase transition; deposition,12116
